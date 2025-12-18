@@ -1,0 +1,7 @@
+{
+  "name": "Electrium: Karmic Winds",
+  "description": "A decentralized energy marketplace transforming every vehicle into a mobile micro-power plant. Monitor energy recovery, trade surplus power, and optimize the distributed network.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
